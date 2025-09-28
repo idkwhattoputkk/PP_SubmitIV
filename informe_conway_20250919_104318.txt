@@ -1,0 +1,58 @@
+INFORME DE RENDIMIENTO - CONWAY'S GAME OF LIFE
+============================================================
+Fecha de ejecución: 2025-09-19 10:43:18
+Sistema: Darwin 24.6.0
+
+RESUMEN EJECUTIVO
+------------------------------
+Programas ejecutados exitosamente: 3/3
+Programas exitosos: Secuencial, Multithreading, Multiprocessing
+
+COMPARACIÓN DE RENDIMIENTO
+-----------------------------------
+Ranking por tiempo promedio (menor es mejor):
+1. Multiprocessing: 1.576 s (tiempo total: 9.006 s)
+2. Secuencial: 3.467 s (tiempo total: 17.797 s)
+3. Multithreading: 3.483 s (tiempo total: 17.730 s)
+
+Speedup relativo:
+  Multiprocessing: 1.00x
+  Secuencial: 0.45x
+  Multithreading: 0.45x
+
+DETALLES POR PROGRAMA
+-------------------------
+
+SECUENCIAL
+----------
+Estado: ✓ Exitoso
+Tiempo total de ejecución: 17.797 s
+Tiempos individuales: ['3.512', '3.719', '3.420', '3.416', '3.468'] s
+Tiempo mínimo: 3.416 s
+Tiempo máximo: 3.719 s
+Tiempo promedio (sin min/max): 3.467 s
+
+MULTITHREADING
+--------------
+Estado: ✓ Exitoso
+Tiempo total de ejecución: 17.730 s
+Tiempos individuales: ['3.521', '3.444', '3.528', '3.485', '3.414'] s
+Tiempo mínimo: 3.414 s
+Tiempo máximo: 3.528 s
+Tiempo promedio (sin min/max): 3.483 s
+
+MULTIPROCESSING
+---------------
+Estado: ✓ Exitoso
+Tiempo total de ejecución: 9.006 s
+Tiempos individuales: ['1.548', '1.463', '1.502', '1.679', '1.715'] s
+Tiempo mínimo: 1.463 s
+Tiempo máximo: 1.715 s
+Tiempo promedio (sin min/max): 1.576 s
+
+CONFIGURACIÓN DEL SISTEMA
+------------------------------
+Núcleos de CPU: 8
+Hilos utilizados (multithreading/multiprocessing): 16
+Tamaño de la grilla: 750x750 (562,500 celdas)
+Iteraciones por programa: 5

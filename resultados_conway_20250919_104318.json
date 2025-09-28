@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-09-19T10:43:18.465979",
+  "system_info": {
+    "platform": "Darwin",
+    "release": "24.6.0",
+    "cpu_count": 8
+  },
+  "results": {
+    "Secuencial": {
+      "success": true,
+      "stdout": "Corrida 1: 3.512 s\nCorrida 2: 3.719 s\nCorrida 3: 3.420 s\nCorrida 4: 3.416 s\nCorrida 5: 3.468 s\n\nPromedio (sin min y max): 3.46673846244812 s\n",
+      "stderr": "",
+      "total_time": 17.796512842178345,
+      "returncode": 0
+    },
+    "Multithreading": {
+      "success": true,
+      "stdout": "Corrida 1: 3.521 s\nCorrida 2: 3.444 s\nCorrida 3: 3.528 s\nCorrida 4: 3.485 s\nCorrida 5: 3.414 s\n\nResultados finales\nTiempos: ['3.521', '3.444', '3.528', '3.485', '3.414']\nPromedio (sin min y max): 3.483 s\n",
+      "stderr": "",
+      "total_time": 17.730180025100708,
+      "returncode": 0
+    },
+    "Multiprocessing": {
+      "success": true,
+      "stdout": "Corrida 1: 1.548 s\nCorrida 2: 1.463 s\nCorrida 3: 1.502 s\nCorrida 4: 1.679 s\nCorrida 5: 1.715 s\n\nResultados finales\nTiempos: ['1.548', '1.463', '1.502', '1.679', '1.715']\nPromedio (sin min y max): 1.576 s\n",
+      "stderr": "",
+      "total_time": 9.005618333816528,
+      "returncode": 0
+    }
+  }
+}
